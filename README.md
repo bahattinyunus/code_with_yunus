@@ -66,3 +66,7 @@ graph LR
 <div align="center">
   <sub>Built for <b>code_with_yunus</b> by <b>Antigravity AI</b></sub>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
